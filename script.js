@@ -788,7 +788,7 @@ let galaxyAudio = null;
 
 function preloadGalaxyAudio() {
   const audioSources = [
-   "https://youtu.be/s5XDsHedgBQ?si=Q7L-_q3i8m22FzIT"
+   "https://www.youtube.com/watch?v=s5XDsHedgBQ"
   ];
 
   const randomIndex = Math.floor(Math.random() * audioSources.length);
